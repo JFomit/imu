@@ -1,0 +1,27 @@
+[package]
+edition = "2021"
+name = "acs-imu"
+version = "0.1.0"
+license = "MIT"
+
+[dependencies]
+acs-protocol.workspace = true
+
+# cortex specific
+cortex-m.workspace = true
+cortex-m-rt.workspace = true
+panic-probe.workspace = true
+
+embassy-executor.workspace = true
+embassy-time.workspace = true
+embassy-stm32 = { workspace = true, features = ["time"] }
+
+# logging
+defmt.workspace = true
+defmt-rtt.workspace = true
+libm.workspace = true
+
+[[bin]]
+name = "acs-imu"
+test = false
+bench = false
